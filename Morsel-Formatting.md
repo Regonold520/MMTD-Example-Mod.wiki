@@ -37,9 +37,18 @@ This function runs everytime that the morsel's cooldown has completed for exampl
 
 If my morsel had a cooldown of 1 then the function would run every second
 
-It is vital you have the 
+It is vital you have the:
 ```
 util.wait(self.cooldown)
 self:tick()
 ```
-At the end of the tick as the wait() just waits the morsel's cooldown, and then the following line reruns the morsel's tick
+at the end of the tick. As the wait() just waits the morsel's cooldown, and then the following line reruns the morsel's tick
+
+## Path 1 Change Function
+![image](https://github.com/user-attachments/assets/da83b7b5-c927-48b7-b16c-e43196443b95)
+
+This code will be ran everytime your morsel is upgraded on path one (At the time of writing this there is only 1 path)
+
+You would typically do stat changes in this function which will be displayed in later guides
+
+The "stage" parameter is the current upgrade state of the morsel it goes from 1 - 5
